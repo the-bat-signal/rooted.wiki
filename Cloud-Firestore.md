@@ -18,12 +18,12 @@
 * therefore filepaths will typically look like collection/document/collection/document, etc.
 
 # Tutorials
-[Firebase/Firestore Overview](https://www.youtube.com/watch?v=v_hR4K4auoQData)
-[Cloud Firestore Web Codelab](https://firebase.google.com/codelabs/firestore-web#0)
+## [Firebase/Firestore Overview](https://www.youtube.com/watch?v=v_hR4K4auoQData)
+## [Cloud Firestore Web Codelab](https://firebase.google.com/codelabs/firestore-web#0)
 * includes a walkthrough live demo
-[Firebase Data Modeling Session (example of making a Jeopardy game)](https://youtu.be/i-SP9WeZ5SE)
+## [Firebase Data Modeling Session (example of making a Jeopardy game)](https://youtu.be/i-SP9WeZ5SE)
 * for documents, you can make unique Document IDs by typing something like `uid_davideast` for the Document ID (on Firebase Console)
-[Firestore Data Modeling - Five Cool Techniques](https://youtu.be/35RlydUf6xo)
+## [Firestore Data Modeling - Five Cool Techniques](https://youtu.be/35RlydUf6xo)
 * Firestore databases can in fact represent relational databases
 * for many-to-many relationships, it’s good to have the document with the “smaller side” of the relationship actually represent the relationship
 * you want to pre-render data so it fits view of your screen
@@ -38,7 +38,7 @@
 * document can hold many data, collection can hold many documents, and one Firestore database can hold many collections
 * there are no server-side JOINs in Firestore
 * their [repo](https://github.com/nsebhastian/react-firestore-example) for this project
-[Firebase - Back To Basics](https://www.youtube.com/watch?v=q5J5ho7YUhA&t=324s)
+## [Firebase - Back To Basics](https://www.youtube.com/watch?v=q5J5ho7YUhA&t=324s)
 * This tutorial includes deployment and User Auth walkthroughs; User Auth looks very simple using Firebase
 * Firebase user gets created in Firebase dashboard on the Firebase Console where it can be managed
 * to associate a document with a user, reference their `user.uid` on the document itself, so we can query all the documents with that `user.uid`
