@@ -1,4 +1,4 @@
-Problems we want to solve
+# Problems we want to solve
 plants; common houseplants knowledge; taking care of
 picturing furniture in your house
 Indigenous land acknowledgement
@@ -24,7 +24,8 @@ language-learning game
 (speech/tone recognition) Web Speech API; Speech Recognition interface
 location, maps
 visuals; data visualization; games
-Data:
+
+# Data:
 using Google Cloud Firestore 
 Map data
 Languages
@@ -33,12 +34,12 @@ Community links
 User Info
 
 
-MAP:
+# MAP:
 Modern US map, with an overlay of the Indigenous territories?
 Territories are submitted by the peoples, represent historical context. For land ack, you say it’s the 
 Nation = current modern representation of that group
 
-Rooted ideas
+# Rooted ideas
 T1 - speech recog/education
 levels? ~ 
 T2 - social, connect ppl and resources/events/meetups
@@ -60,7 +61,7 @@ Elisa:
 include links to other language-learning resources for ones that information does not exist
 
 
-Technology Stack ideas
+# Technology Stack ideas
 TensorFlow → Magenta (pitch detection API)
 Tone.js
 Angular (like React)
@@ -72,7 +73,7 @@ Sass (for CSS)
 BootstrapJS (HTML-based)
 Material-UI for templates
 
-VictoryJS, D3 (data viz)
+# VictoryJS, D3 (data viz)
 can handle DOM manipulation
 https://d3js.org/
 Sockets (chat features)
@@ -91,14 +92,12 @@ Mapbox GL JS (more industry-standard than Google Maps)
 PWA so it will work on desktop and mobile
 
 
-Indigenous languages currently on Google Translate
+# Indigenous languages currently on Google Translate
 Hawai’ian
 Irish
 Maori
 
-
-
-Colors
+# Colors
 32936F
 3E1929
 7A8450
@@ -109,6 +108,7 @@ FFA3A5
 C08552
 895737
 https://coolors.co/bee7b8-32936f-7a8450-c08552-895737-3e1929-ff7073-f5c000-051d23
-Extra Resources
+
+# Extra Resources
 Wikipedia article on phonetic symbols in Unicode
 Using phonetic symbols in actual code with IBM TTS
