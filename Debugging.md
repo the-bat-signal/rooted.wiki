@@ -10,4 +10,4 @@ GITHUB COMMAND LINE BULLSHET
 
 * Go through any merge conflicts, if any => git add . Git commit
 
-* Git push origin <newBranch>
+* Git push origin {newBranch}
