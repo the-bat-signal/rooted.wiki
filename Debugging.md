@@ -4,9 +4,9 @@ GITHUB COMMAND LINE BULLSHET
 
 * Git pull origin main
 
-* Git checkout -b <newBranch>
+* Git checkout -b {newBranch}
 
-* Git merge <OGBranch (that was giving you troubles)>
+* Git merge {OGBranch (that was giving you troubles)}
 
 * Go through any merge conflicts, if any => git add . Git commit
 
