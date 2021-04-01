@@ -1,5 +1,7 @@
 GITHUB COMMAND LINE BULLSHET
 
+* Close current bad pull request on GitHub
+
 * Git checkout main
 
 * Git pull origin main
