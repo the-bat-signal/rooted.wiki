@@ -20,17 +20,18 @@ _“The Eastern Dakota are the Santee (Isáŋyathi or Isáŋ-athi; "knife" + "en
 * > pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_1.mp3
 * **Haŋ : Hello or Yes **
 > * pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_2.mp3
-Goodbye: Dakota people do not say goodbye, they say see you later or see you soon. 
-***See you later/See you soon: ***need confirmation
-How are you: To´ked yauŋ he? 
-Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_6.mp3
-I am fine: Taŋyaŋ wauŋ do.
- Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_7.mp3
-I am called [name]: [name] emakiyapi ye.
-Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_12.mp3
-What are you called?: To´ked eniciyapi he?
-Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_11.mp3
-Mohegan-Pequot (Mohegan dialect)
+* **Goodbye: Dakota people do not say goodbye, they say see you later or see you soon. **
+* **See you later/See you soon: Tókša akhé! **
+* **How are you: To´ked yauŋ he? **
+> * Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_6.mp3
+* **I am fine: Taŋyaŋ wauŋ ye/do.**
+> * Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_7.mp3
+* **I am called [name]: [name] emakiyapi ye/do. **
+> * Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_12.mp3
+* **What are you called?: To´ked eniciyapi he?**
+> * Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_11.mp3
+
+# Mohegan-Pequot (Mohegan dialect)
 Current Nations:
 Mohegan Tribe: https://www.mohegan.nsn.us/
 The Mashantucket (Western) Pequot Tribal Nation: https://www.mptn-nsn.gov/Default.aspx
