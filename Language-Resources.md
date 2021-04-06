@@ -32,35 +32,34 @@ _“The Eastern Dakota are the Santee (Isáŋyathi or Isáŋ-athi; "knife" + "en
 > * Pronunciation: https://mnhs.gitlab.io/archive/beginning-dakota/beginningdakota.org/audio/4_11.mp3
 
 # Mohegan-Pequot (Mohegan dialect)
-Current Nations:
-Mohegan Tribe: https://www.mohegan.nsn.us/
-The Mashantucket (Western) Pequot Tribal Nation: https://www.mptn-nsn.gov/Default.aspx
-the Mashantucket Pequot Reservation, where many members of the Mashantucket Pequot tribal members continue to live, is one of the oldest, continuously occupied Indian reservations in North America.
+**Current Nations:**
+* Mohegan Tribe: https://www.mohegan.nsn.us/
+* The Mashantucket (Western) Pequot Tribal Nation: https://www.mptn-nsn.gov/Default.aspx
+> * the Mashantucket Pequot Reservation, where many members of the Mashantucket Pequot tribal members continue to live, is one of the oldest, continuously occupied Indian reservations in North America.
 
-Languages: 
- The two Algonkian languages Mahican and Mohegan are related and have similar-sounding names, but they are linguistically distinct from each other, like Spanish and Italian.
-Sources: Mohican  Mohegan
-The Mohegan language was once spoken by several related tribes of New England, including the Pequots, Montauks, and Niantics.
-Mahican/Mohican are kind of interchangeably used on this website but it seems Mahican is usually referring to the Peoples whereas Mohican refers to the language
-The colonial fun fact explores why this confusion occurs~
-Mohegan language restoration: https://www.mohegan.nsn.us/about/information/restoration-project
+**Languages: **
+* The two Algonkian languages Mahican and Mohegan are related and have similar-sounding names, but they are linguistically distinct from each other, like Spanish and Italian.
+> * Sources: [Mohican](http://www.native-languages.org/mohican.htm)  [Mohegan](http://www.native-languages.org/mohegan.htm)
+> * The Mohegan language was once spoken by several related tribes of New England, including the Pequots, Montauks, and Niantics.
+> * Mahican/Mohican are kind of interchangeably used on this website but it seems Mahican is usually referring to the Peoples whereas Mohican refers to the language
+* Mohegan language restoration: https://www.mohegan.nsn.us/about/information/restoration-project
 
-Diné Bikéyah (Diné Bizaad language)
-Also known as Navajo
-Current Nations:
-Navajo Nation
-https://www.navajo-nsn.gov/
-Language:
-Diné Bizaad (Navajo) 
-https://omniglot.com/language/phrases/navajo.php#phrases
+# Diné Bikéyah (Diné Bizaad language)
+_Also known as Navajo_
+**Current Nations:**
+* Navajo Nation
+* https://www.navajo-nsn.gov/
+**Language:**
+* Diné Bizaad (Navajo) 
+* https://omniglot.com/language/phrases/navajo.php#phrases
 
-Beginning Phrases:
-Hello: Yá'át'ééh
-Goodbye: Hágoónee’ ("okay/alright then"), Hágooshį́į́
-How are you: Ąąʼ? (lit. "Well?"),  Ąąʼ haʼíí baa naniná? (lit. "What are you doing?")
-I am fine: ‘Áh nístsʼííd (a reply to how are you)
-My name is….: Shí éí ... yinishyé
-What are you called: Haash yinilyé?
+**Beginning Phrases:**
+* Hello: Yá'át'ééh
+* Goodbye: Hágoónee’ ("okay/alright then"), Hágooshį́į́
+* How are you: Ąąʼ? (lit. "Well?"),  Ąąʼ haʼíí baa naniná? (lit. "What are you doing?")
+* I am fine: ‘Áh nístsʼííd (a reply to how are you)
+* My name is….: Shí éí ... yinishyé
+* What are you called: Haash yinilyé?
 
 Cherokee
 Current Nations:
