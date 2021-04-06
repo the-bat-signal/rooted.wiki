@@ -61,12 +61,12 @@ _Also known as Navajo_
 * My name is….: Shí éí ... yinishyé
 * What are you called: Haash yinilyé?
 
-Cherokee
-Current Nations:
- Tsalaguwetiyi (Cherokee, East)
-Cherokee (Oklahoma) (West)
-Language(s):
-ᏣᎳᎩ ᎦᏬᏂᎯᏍᏗ Tsalagi Gawonihisdi (Cherokee)
+# Cherokee
+**Current Nations:**
+* Tsalaguwetiyi (Cherokee, East)
+* Cherokee (Oklahoma) (West)
+****Language(s):
+* ᏣᎳᎩ ᎦᏬᏂᎯᏍᏗ Tsalagi Gawonihisdi (Cherokee)
 
 Beginning Phrases:
 Hello!: ᎣᏏᏲ! Osiyo! 
